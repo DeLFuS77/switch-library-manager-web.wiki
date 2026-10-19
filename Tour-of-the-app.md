@@ -129,8 +129,13 @@ fit. Change the list, then download it or copy the games to the card in one go.
 ![The Tasks page](https://raw.githubusercontent.com/wiki/DeLFuS77/switch-library-manager-web/images/tasks.png)
 
 Synchronizations, scans, compressions, checks and cleanups with their progress, speed and time left, the file each
-worker is on with the cover of its game, and the next one. Compressions can be paused, resumed and cancelled. Failed
-tasks stay until you dismiss them.
+worker is on with the cover of its game, and the next one. The total bar goes from red to green as the task advances,
+and moves from the first megabytes of a long task; under it, a compression shows the space saved so far. When a file
+ends, its bar fills up and the next file moves up into its place. Compressions can be paused, resumed and cancelled.
+Failed tasks stay until you dismiss them.
+
+The bar of a synchronization, in its notice at the bottom of every page, changes colour the same way, with its percent
+beside it.
 
 ## Save backups
 
@@ -145,7 +150,8 @@ The backups of your saves that JKSV uploaded from the console, by game, with the
 
 Grouped by what they are for: **your library** (folders, keys, ignored items), **how it works** (general, background
 work, automations, compression, notifications), **extras** (save vault, app on your phone) and **maintenance**
-(backups of the configuration, diagnostics). The wizard can be opened again from here.
+(backups of the configuration, diagnostics). The cheats and whether the old updates that have cheats are kept are in
+**Ignored items**, next to hiding the demos. The wizard can be opened again from here.
 
 ## Diagnostics
 

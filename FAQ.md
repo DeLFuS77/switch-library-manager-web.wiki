@@ -32,7 +32,13 @@ yours. Open the game page: the version history shows the one installed and the l
 ## Why are there no cheats for my game?
 
 Cheats are made for one version of a game. When the database has cheats only for other versions, the game page says
-which; update (or keep) the game to that version. See [Cheats](Cheats).
+which, and **Filters › Other › With cheats for another version** lists those games; update (or keep) the game to that
+version. The app keeps the old update that has cheats when the newer one has none. See [Cheats](Cheats).
+
+## Why is a cartridge named after several games?
+
+It is a collection: one cartridge with several games, each with its update. Organize names it after all of them so it
+is not mistaken for the update of one game. See [Cartridges with several games](Organize-and-duplicates#cartridges-with-several-games).
 
 ## Does it work without internet?
 

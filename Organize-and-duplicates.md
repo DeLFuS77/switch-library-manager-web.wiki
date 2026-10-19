@@ -48,6 +48,10 @@ Switch/
 version replaced. With **Delete empty folders afterwards** on, the folders left empty go too, also those a complete
 pack leaves. Every action shows its list first.
 
+An old update stays when there are cheats for it and none for the newer one, so the game can still be played with
+cheats: see [Keeping the update that has cheats](Cheats#keeping-the-update-that-has-cheats). The switch **Keep an old
+update that has cheats when the newer one has none** turns it off.
+
 ## Duplicates
 
 When the same game, update or DLC is in two files, one is kept and the other is listed in **Issues** and **Space** as a
@@ -69,6 +73,22 @@ choice above says. The choice is remembered for those files.
 **Files with several titles.** A cartridge with a collection of games, or a pack, can be a duplicate of one game while it
 holds others the library keeps. Such a file is never deleted: Issues and Space say so, and the game page lists the
 games the file holds. To keep only some of them, split it (see [Compression](Compression#complete-packs-and-splitting)).
+
+## Cartridges with several games
+
+A dump of a cartridge with a collection of games (like *KEMCO RPG Selection*, with four games) holds every game and
+its update. Organize names it after all of its games, the first ones while they fit and how many more, with the ID of
+the first game and the number of games:
+
+```
+Switch/
+└── Alphadia Genesis 2 + Asdivine Cross + 2 more/
+    └── Alphadia Genesis 2 + Asdivine Cross + 2 more [01005CE015080000][4 games].xcz
+```
+
+With **Create a folder per game** off, it stays in its folder with that name; with **Rename files** off, it keeps its
+name and only moves. The games it holds do not move it again as their update, so it is not left in the `Updates`
+folder of one of them. To have each game in a file of its own, split it from **Compress › Split multi-title files**.
 
 The **Space** page shows how much old updates, duplicates and already compressed originals take, and frees it safely.
 
