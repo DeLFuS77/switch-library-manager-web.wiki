@@ -70,6 +70,12 @@ problem (identified by its name only, for example) is never preferred to one wit
 **Keep this one.** Each duplicate in **Issues** has a button to keep that copy instead of the other one, whatever the
 choice above says. The choice is remembered for those files.
 
+**When the copy that stays was not checked whole.** Space only deletes a duplicate once the copy that stays was
+verified. An update cannot be checked whole on its own (part of it changes its game, which is needed to check it), so
+its check ends "without errors, but not whole". Such a duplicate is not selected with the others, but you can tick it
+yourself: the page asks first, naming both files. Organize and the automations still keep it. A copy that stays and is
+damaged, not verified yet or missing still blocks the delete.
+
 **Files with several titles.** A cartridge with a collection of games, or a pack, can be a duplicate of one game while it
 holds others the library keeps. Such a file is never deleted: Issues and Space say so, and the game page lists the
 games the file holds. To keep only some of them, split it (see [Compression](Compression#complete-packs-and-splitting)).

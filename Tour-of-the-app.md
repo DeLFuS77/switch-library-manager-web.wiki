@@ -91,7 +91,8 @@ download as an image and share.
 
 Every file that could not be added to the library, damaged files, duplicates and old versions, grouped by kind, each
 with the reason in plain words and what to do. Files cut short (an interrupted copy or download) and damaged files can
-be deleted from here; duplicates have **Keep this one**; unsupported file types can be ignored.
+be deleted from here, all at once; each file that cannot be read, is damaged or cut short also has its own **Delete**
+button, after a confirmation; duplicates have **Keep this one**; unsupported file types can be ignored.
 
 ## Space
 

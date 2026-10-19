@@ -9,6 +9,8 @@
   every update with its date, the one installed, and a link to what is new
 - Favorites, your own collections of games ("Playing", "For the kids"...) and actions on several games at once
 - SD card planner: the games that fit on a card by what you like, copied to the card in one go
+- **Upload games** from the browser of any device to the library folder, by the button of the Library or by dropping
+  them on the page; a cut connection goes on where it stopped (see [Uploading games](Uploading-games))
 
 **Discover**
 - **You might like**: games you do not have, like the ones you like most
@@ -26,7 +28,7 @@
 **Cheats**
 - The games with cheats for the version you have are marked, with a filter; the game page lists them and gives them
   ready for the SD card, and the whole library at once in one ZIP. From [switch-cheats-db](https://github.com/HamletDuFromage/switch-cheats-db),
-  downloaded once a day at most; it can be turned off in Settings
+  downloaded once a day at most; it can be turned off in Settings. New cheats for your games can be notified
 
 **Statistics**
 - Charts of your library: space by content and format, genres, publishers, years, the largest games and its history

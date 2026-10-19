@@ -31,6 +31,22 @@ tool is told apart and is not damaged.
 **A file was "cut short".** A copy or a download stopped halfway. Issues can delete these files once they have not
 changed for some minutes.
 
+**A file "cannot be read" ("invalid NCA magic").** Its contents cannot be decrypted: a damaged copy, a format the app
+does not know, or a file encrypted with keys other than yours (some files shared with strange names are not real
+dumps). Check it on your computer; to remove it, its row in **Issues** has a **Delete** button.
+
+### A compression says the game has no ticket
+
+The NSP has no ticket and `title.keys` does not have its title key, so it cannot be decrypted to compress it; the
+original is kept. Add the `title.keys` dumped from your console in **Settings**, or get a copy of the game with its
+ticket.
+
+**The Tasks page shows a task that ended long ago.** Before 1.50.0, with several tabs of the app open, the browser could
+run out of connections to the server and the page stopped updating. Update the app; meanwhile, reload the page.
+
+**Safari on iPhone closes the Library ("a problem repeatedly occurred").** Before 1.50.1 going from page to page could
+use too much memory on iOS. Update the app.
+
 **The first scan is slow.** On a NAS with thousands of files the first scan reads every file; the next ones only read
 what changed. `scan_workers` in `settings.json` sets how many files are read at once (more for fast network storage,
 `1` for a single slow disk).

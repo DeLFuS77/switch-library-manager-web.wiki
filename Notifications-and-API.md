@@ -2,6 +2,15 @@ After every synchronization the app can tell you about new updates and DLC of yo
 a Telegram bot or any webhook that accepts JSON (ntfy, Home Assistant, n8n...). Set them in **Settings >
 Notifications**; only new items are reported.
 
+What is told, each with its switch:
+
+- New updates and DLC of your games
+- Your wishlist: a wished game that comes out, or gets new DLC
+- **New cheats for my games**: the [cheats](Cheats) database gets cheats for the version of a game you have, or a game
+  you updated has cheats for its new version. The first time, the games that have cheats already are only recorded,
+  so you are not sent hundreds of them at once
+- New games and DLC that appear in your folders
+
 ## API
 
 The JSON API lists the library and its statistics and downloads files. It is described in

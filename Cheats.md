@@ -44,7 +44,11 @@ database knows have cheats.
 - **Game page:** the **Cheats** section lists the names of the cheats of your version, with two downloads: a ZIP for
   the SD card and the text file alone (`<build ID>.txt`). When the database only has cheats for other versions of the
   game, it says which: update (or keep) the game to that version to use them.
+- **Notifications:** with **Settings › Notifications › Notify new cheats for my games** on, a game that gets cheats for
+  your version is told by Discord, Telegram or the webhook (see [Notifications and API](Notifications-and-API)).
 - **API:** `GET /api/titles/{titleId}/cheats.txt`, `GET /api/titles/{titleId}/cheats.zip` and `GET /api/cheats.zip`.
+
+The legend above the covers of the Library explains the violet wand when some of your games have cheats.
 
 ## Using them on the console
 

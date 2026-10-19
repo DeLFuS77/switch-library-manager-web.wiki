@@ -10,6 +10,7 @@
 **Guides**
 - [Organize and duplicates](Organize-and-duplicates)
 - [Compression](Compression)
+- [Uploading games](Uploading-games)
 - [Cheats](Cheats)
 - [Users and security](Users-and-security)
 - [Times to beat and sagas](Times-to-beat-and-sagas)

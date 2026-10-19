@@ -27,6 +27,11 @@ makers save little, and the page shows an estimate for each file from what your 
 **Which installers.** DBI and Tinfoil install NSZ and XCZ directly. For a tool that only takes NSP, decompress the NSZ
 below on the same page.
 
+**Games without a ticket.** Some NSP have no ticket, and then their title key must be in `title.keys`. Without it the
+game cannot be decrypted, so it cannot be compressed: the task says so in your language, with how to fix it (add the
+`title.keys` of your console in **Settings**, or use a copy of the game with its ticket), and the original stays as it
+is.
+
 **Speed**: in Settings › Compression choose the processor threads per file and how many files are worked on at once,
 or press **Measure this server**: for about half a minute it compresses parts of your biggest games with several
 settings and chooses the fastest. The disk usually sets the speed more than the processor, so several files with few
