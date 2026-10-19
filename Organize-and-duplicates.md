@@ -1,0 +1,47 @@
+The Organize page moves and renames files according to its options. Every action shows the exact list of changes
+first, and nothing happens until you apply them. Existing files are never overwritten, files that changed since the
+last scan are not deleted, and split files are left untouched.
+
+Templates for folder and file names can use:
+
+| Placeholder | Value |
+|---|---|
+| `{TITLE_NAME}` | Game name |
+| `{TITLE_ID}` | Title ID |
+| `{VERSION}` | Version number of the file, like `65536` |
+| `{VERSION_TXT}` | Version as shown on the console, like `1.0.1` |
+| `{REGION}` | Region |
+| `{TYPE}` | `BASE`, `UPD` or `DLC` |
+| `{DLC_NAME}` | DLC name |
+
+Templates must contain `{TITLE_NAME}` or `{TITLE_ID}`.
+
+## Old updates and empty folders
+
+**Delete old updates** (on the Organize page, or by itself in the automations) deletes the update and DLC files a newer
+version replaced. With **Delete empty folders afterwards** on, the folders left empty go too, also those a complete
+pack leaves. Every action shows its list first.
+
+## Duplicates
+
+When the same game, update or DLC is in two files, one is kept and the other is listed in **Issues** and **Space** as a
+duplicate. **Organize › Copy of a duplicate to keep** chooses which:
+
+| Choice | Kept |
+|---|---|
+| The first one found | The file the scan found first (as before) |
+| NSP or NSZ | The NSP or NSZ over the XCI or XCZ |
+| XCI or XCZ | The XCI or XCZ over the NSP or NSZ |
+| Let the app choose | A file with several titles, which stays anyway, and otherwise the smaller file |
+
+Changing it scans the library again, and the message tells how many duplicates keep the other copy now. A file with a
+problem (identified by its name only, for example) is never preferred to one without.
+
+**Keep this one.** Each duplicate in **Issues** has a button to keep that copy instead of the other one, whatever the
+choice above says. The choice is remembered for those files.
+
+**Files with several titles.** A cartridge with a collection of games, or a pack, can be a duplicate of one game while it
+holds others the library keeps. Such a file is never deleted: Issues and Space say so, and the game page lists the
+games the file holds. To keep only some of them, split it (see [Compression](Compression#complete-packs-and-splitting)).
+
+The **Space** page shows how much old updates, duplicates and already compressed originals take, and frees it safely.

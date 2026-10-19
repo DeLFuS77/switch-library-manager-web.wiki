@@ -1,0 +1,25 @@
+**[Home](Home)**
+
+**Get started**
+- [Installation](Installation)
+- [Keys and first start](Keys-and-first-start)
+- [Features](Features)
+
+**Guides**
+- [Organize and duplicates](Organize-and-duplicates)
+- [Compression](Compression)
+- [Cheats](Cheats)
+- [Users and security](Users-and-security)
+- [Times to beat and sagas](Times-to-beat-and-sagas)
+- [App on your phone](App-on-your-phone)
+- [Save vault](Save-vault)
+- [Notifications and API](Notifications-and-API)
+- [Settings and backups](Settings-and-backups)
+
+**Help**
+- [Updating](Updating)
+- [Troubleshooting](Troubleshooting)
+- [Demo mode](Demo-mode)
+- [Building](Building)
+
+[Report a problem](https://github.com/DeLFuS77/switch-library-manager-web/issues) · [Ko-fi](https://ko-fi.com/delfus77)

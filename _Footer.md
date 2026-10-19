@@ -1,0 +1,1 @@
+Free and open source under the [AGPL-3.0](https://github.com/DeLFuS77/switch-library-manager-web/blob/master/LICENSE). No keys, games or copyrighted content are included or downloaded. [Disclaimer](https://github.com/DeLFuS77/switch-library-manager-web/blob/master/README.md#disclaimer)
