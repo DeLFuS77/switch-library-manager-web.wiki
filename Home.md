@@ -45,10 +45,14 @@ Linux, Docker, NAS and Raspberry Pi.
 
 <sub>The tour and the screenshots show the demo mode: the games, publishers and covers are made up.</sub>
 
+![The Library](https://raw.githubusercontent.com/wiki/DeLFuS77/switch-library-manager-web/images/library.png)
+
 ## Start here
 
 | | |
 |---|---|
+| [Getting started](Getting-started) | From installing to a library that keeps itself up to date, step by step |
+| [Tour of the app](Tour-of-the-app) | Every page, with a screenshot and what it is for |
 | [Installation](Installation) | Docker, Synology, Portainer, Unraid, Windows, macOS, Linux and Raspberry Pi |
 | [Keys and first start](Keys-and-first-start) | Your `prod.keys`, and the setup wizard |
 | [Features](Features) | Everything the app does |
@@ -67,6 +71,7 @@ Linux, Docker, NAS and Raspberry Pi.
 
 ## Help
 
+- [FAQ](FAQ) · [Glossary](Glossary): NSP, NSZ, XCI, title ID, build ID...
 - [Updating](Updating) · [Troubleshooting](Troubleshooting) · [Demo mode](Demo-mode) · [Building](Building)
 - [Report a problem or ask for a feature](https://github.com/DeLFuS77/switch-library-manager-web/issues)
 

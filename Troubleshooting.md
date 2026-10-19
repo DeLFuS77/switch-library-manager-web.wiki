@@ -1,3 +1,5 @@
+![The Diagnostics page](https://raw.githubusercontent.com/wiki/DeLFuS77/switch-library-manager-web/images/diagnostics.png)
+
 **Diagnostics** (in the footer and in Settings) checks at a glance the keys, the library folders, the titles database,
 the free space, the automatic copies and the protection, and tells what to do about what is wrong. **Copy the report**
 to ask for help: it holds no key and no password.
@@ -17,6 +19,24 @@ example a key missing from an old `prod.keys` or a damaged file.
 
 **No covers.** Covers are downloaded from the Nintendo servers during the scan. If your network blocks them, the
 placeholder is shown and the next scan tries again.
+
+**A file is "identified by file name only".** The app could not read it with your keys (no keys, or a key missing
+for a newer firmware) and recognized it by its name. It works, but cannot be checked or compressed until the keys
+can read it.
+
+**A file is "damaged".** Its content does not match its content ID: the copy is broken. Get it again; until then the
+app never deletes the other copies of that title because of it. A file whose NCA header was rewritten by another
+tool is told apart and is not damaged.
+
+**A file was "cut short".** A copy or a download stopped halfway. Issues can delete these files once they have not
+changed for some minutes.
+
+**The first scan is slow.** On a NAS with thousands of files the first scan reads every file; the next ones only read
+what changed. `scan_workers` in `settings.json` sets how many files are read at once (more for fast network storage,
+`1` for a single slow disk).
+
+**Covers or the titles database do not download.** A firewall, a DNS filter or a VPN may block the Nintendo servers
+or GitHub. The app keeps working with what it has and tries again on the next synchronization.
 
 **Reporting a problem.** Use the [issue tracker](https://github.com/DeLFuS77/switch-library-manager-web/issues). Set
 `debug` to `true` in `settings.json` and attach the log, but **never your keys**.

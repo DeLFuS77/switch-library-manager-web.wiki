@@ -1,3 +1,5 @@
+![Settings](https://raw.githubusercontent.com/wiki/DeLFuS77/switch-library-manager-web/images/settings.png)
+
 Most settings are in the web interface. `settings.json` in the data folder also has:
 
 | Setting | Description |

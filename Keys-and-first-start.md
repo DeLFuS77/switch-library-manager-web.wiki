@@ -7,6 +7,11 @@ when the names are wrong, and you can compress and decompress them.
 | `prod.keys` | Reading your files and compressing them. Dump it from your own console |
 | `title.keys` | Only to compress games whose NSP has no ticket. Dumped together with `prod.keys` |
 
+**How to get them.** On a console that runs custom firmware, a key dumping tool (such as Lockpick_RCM) writes
+`prod.keys` and `title.keys` to the SD card, usually in `sd:/switch/`. Dump them again after updating the console, so
+games made for the new firmware can be read too. Keys are yours: never share them nor post them in issues, logs or
+screenshots.
+
 Put them in the data folder (with Docker, the folder mounted on `/usr/local/share/switch-library-manager-web`), or set
 another folder in **Settings**. You can also upload them from the browser, in **Settings › Library** or in the setup
 wizard: the app checks they are keys of a console, keeps them in its data folder (readable by itself only) and never

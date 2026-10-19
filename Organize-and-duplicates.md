@@ -1,3 +1,5 @@
+![The Organize page](https://raw.githubusercontent.com/wiki/DeLFuS77/switch-library-manager-web/images/organize.png)
+
 The Organize page moves and renames files according to its options. Every action shows the exact list of changes
 first, and nothing happens until you apply them. Existing files are never overwritten, files that changed since the
 last scan are not deleted, and split files are left untouched.
@@ -15,6 +17,30 @@ Templates for folder and file names can use:
 | `{DLC_NAME}` | DLC name |
 
 Templates must contain `{TITLE_NAME}` or `{TITLE_ID}`.
+
+Some examples, for the first update of *Super Mario Odyssey*:
+
+| Template | Name |
+|---|---|
+| `{TITLE_NAME} [{TITLE_ID}][v{VERSION}]` | `Super Mario Odyssey [0100000000010800][v65536].nsp` |
+| `{TITLE_NAME} {VERSION_TXT} [{TYPE}]` | `Super Mario Odyssey 1.0.1 [UPD].nsp` |
+| `[{TITLE_ID}] {TITLE_NAME} ({REGION})` | `[0100000000010800] Super Mario Odyssey (US).nsp` |
+
+The name like the first one, the one of the shops, is what most tools understand best, also the app itself when it
+has no keys. **Switch safe names** keeps only ASCII letters, for SD cards formatted on the console.
+
+A typical layout, with a folder per game and the updates and DLC in their own subfolders:
+
+```
+Switch/
+├── Super Mario Odyssey [0100000000010000]/
+│   ├── Super Mario Odyssey [0100000000010000][v0].nsz
+│   ├── Updates/
+│   │   └── Super Mario Odyssey [0100000000010800][v65536].nsz
+│   └── DLC/
+│       └── Super Mario Odyssey - Costume Pack [0100000000011001][v0].nsz
+└── ...
+```
 
 ## Old updates and empty folders
 
@@ -45,3 +71,5 @@ holds others the library keeps. Such a file is never deleted: Issues and Space s
 games the file holds. To keep only some of them, split it (see [Compression](Compression#complete-packs-and-splitting)).
 
 The **Space** page shows how much old updates, duplicates and already compressed originals take, and frees it safely.
+
+<sub>The screenshots show the [demo mode](Demo-mode): the games, publishers and covers are made up.</sub>

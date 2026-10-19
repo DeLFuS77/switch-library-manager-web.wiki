@@ -45,4 +45,13 @@ To turn them off, untick **Settings › Show the cheats of your games** (also in
 3. By default Atmosphère turns the cheats of a game on when it starts. Holding **L** while the game starts loads it
    without cheats; `dmnt_cheats_enabled_by_default` in `atmosphere/config/system_settings.ini` changes the default.
 
+## When there are no cheats for your game
+
+- **Cheats for another version only:** the game page names the versions. Cheats only load with the exact build they
+  were made for, so the game must be at that version (installing an older update over a newer one is not possible
+  without deleting the game).
+- **No cheats at all:** nobody shared cheats for the game yet. New ones come with the next release of the database.
+- **Nothing shown:** check that **Settings › Show the cheats of your games** is on and that the app can reach GitHub;
+  the cheats arrive after the next synchronization.
+
 Use cheats offline and only in single-player games: online play with cheats can get the console banned.

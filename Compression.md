@@ -1,3 +1,5 @@
+![The Compress page](https://raw.githubusercontent.com/wiki/DeLFuS77/switch-library-manager-web/images/compress.png)
+
 The Compress page turns NSP files into NSZ files and XCI files into XCZ files. They take 10 to 60% less space and are
 installed directly by installers such as DBI. It uses your `prod.keys` (and `title.keys` for games without a
 ticket).
@@ -16,6 +18,14 @@ comes back byte for byte (a wrong key only compresses worse).
 XCZ files are written in blocks of 1 MB, as nsz does, so they can be read without decompressing them whole; NSZ files
 are one stream, which saves a bit more. The Tasks page shows the step of each file and, at the end, what each one takes
 now and what was saved.
+
+**Which level.** *Fast* saves a bit less, *Balanced* is the best value for most libraries and *Maximum* gives the
+smallest files at a much slower pace; the difference between balanced and maximum is usually a few percent. A file
+compresses well when its game has much uncompressed data (videos, textures); games already compressed by their
+makers save little, and the page shows an estimate for each file from what your earlier compressions saved.
+
+**Which installers.** DBI and Tinfoil install NSZ and XCZ directly. For a tool that only takes NSP, decompress the NSZ
+below on the same page.
 
 **Speed**: in Settings › Compression choose the processor threads per file and how many files are worked on at once,
 or press **Measure this server**: for about half a minute it compresses parts of your biggest games with several
@@ -58,3 +68,5 @@ A game card dump (XCI or XCZ) with several games, like a collection of games on 
 NSP would mean signing them again. Each part keeps the header of the original card.
 
 Both run as tasks that can be paused and resumed, also after a restart.
+
+<sub>The screenshots show the [demo mode](Demo-mode): the games, publishers and covers are made up.</sub>

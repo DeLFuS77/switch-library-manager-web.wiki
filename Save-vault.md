@@ -1,3 +1,5 @@
+![The Save backups page](https://raw.githubusercontent.com/wiki/DeLFuS77/switch-library-manager-web/images/saves.png)
+
 The save vault keeps the backups of your saves on the server, so a broken SD card or console does not take them. It is
 off until you turn it on in **Settings > Save vault**:
 

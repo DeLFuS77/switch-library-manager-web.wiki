@@ -1,9 +1,11 @@
 **[Home](Home)**
 
 **Get started**
+- [Getting started](Getting-started)
 - [Installation](Installation)
 - [Keys and first start](Keys-and-first-start)
 - [Features](Features)
+- [Tour of the app](Tour-of-the-app)
 
 **Guides**
 - [Organize and duplicates](Organize-and-duplicates)
@@ -17,6 +19,8 @@
 - [Settings and backups](Settings-and-backups)
 
 **Help**
+- [FAQ](FAQ)
+- [Glossary](Glossary)
 - [Updating](Updating)
 - [Troubleshooting](Troubleshooting)
 - [Demo mode](Demo-mode)

@@ -1,3 +1,5 @@
+![The Series page](https://raw.githubusercontent.com/wiki/DeLFuS77/switch-library-manager-web/images/sagas.png)
+
 Optional: the game pages can show how long each game takes to beat (quick, story and 100%), the library can be
 sorted by it and Statistics adds up the hours of your games. The times come from [IGDB](https://www.igdb.com), free
 for non-commercial use, through your own Twitch application:
