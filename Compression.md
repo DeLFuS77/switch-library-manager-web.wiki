@@ -20,7 +20,8 @@ are one stream, which saves a bit more. The Tasks page shows the step of each fi
 now and what was saved.
 
 **Which level.** *Fast* saves a bit less, *Balanced* is the best value for most libraries and *Maximum* gives the
-smallest files at a much slower pace; the difference between balanced and maximum is usually a few percent. A file
+smallest files at a much slower pace (about 10 times slower than balanced, each file on one core); the difference
+between balanced and maximum is usually a few percent. A file
 compresses well when its game has much uncompressed data (videos, textures); games already compressed by their
 makers save little, and the page shows an estimate for each file from what your earlier compressions saved.
 
@@ -35,7 +36,8 @@ is.
 **Speed**: in Settings › Compression choose the processor threads per file and how many files are worked on at once,
 or press **Measure this server**: for about half a minute it compresses parts of your biggest games with several
 settings and chooses the fastest. The disk usually sets the speed more than the processor, so several files with few
-threads each often beat one file with many.
+threads each often beat one file with many. An NSZ is one zstd stream per file, compressed on about one core whatever
+the threads: they speed up game cards (XCZ, in blocks), and more files at once is what uses more cores.
 
 ### How files are checked
 
@@ -52,7 +54,8 @@ patches are compressed too. Like nsz, an XCZ keeps only the secure partition, th
 NSZ files can be decompressed back to NSP on the same page, for tools that do not read NSZ. Every file inside the NSP
 (NCA, ticket, certificate) is the original byte for byte; the container around them can differ in a few kilobytes of
 padding, which installers do not read. The format is the one of [nsz](https://github.com/nicoboss/nsz), written in Go for this project:
-nothing else needs to be installed.
+nothing else needs to be installed. How it was tested on a console, and how it handles the problems known in nsz, is in
+[NSZ compatibility](NSZ-compatibility).
 
 ### Complete packs and splitting
 

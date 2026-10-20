@@ -10,6 +10,7 @@
 **Guides**
 - [Organize and duplicates](Organize-and-duplicates)
 - [Compression](Compression)
+- [NSZ compatibility](NSZ-compatibility)
 - [Uploading games](Uploading-games)
 - [Cheats](Cheats)
 - [Users and security](Users-and-security)
