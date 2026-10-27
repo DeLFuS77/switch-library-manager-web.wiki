@@ -18,6 +18,7 @@
 - [App on your phone](App-on-your-phone)
 - [Save vault](Save-vault)
 - [Notifications and API](Notifications-and-API)
+- [Telegram bot](Telegram-bot)
 - [Settings and backups](Settings-and-backups)
 
 **Help**

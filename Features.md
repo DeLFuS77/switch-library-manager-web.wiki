@@ -76,7 +76,7 @@
   thumbnails load in the background
 - Background hours: keep cover downloads, thumbnails, file checks and compression for the night
 - Live tasks page, scheduled synchronization and notifications (Discord, Telegram, webhook) of new updates, DLC
-  and games
+  and games, and a Telegram bot that answers about your library
 - Weekly backups of your configuration, and a Diagnostics page that checks everything at a glance
 - JSON API with OpenAPI description, e.g. for Home Assistant
 - Installable on your phone's home screen like an app

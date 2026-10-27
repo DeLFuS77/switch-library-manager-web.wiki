@@ -1,6 +1,7 @@
 After every synchronization the app can tell you about new updates and DLC of your games, through a Discord webhook,
 a Telegram bot or any webhook that accepts JSON (ntfy, Home Assistant, n8n...). Set them in **Settings >
-Notifications**; only new items are reported.
+Notifications**; only new items are reported. The Telegram bot can also answer questions about your library: see
+[Telegram bot](Telegram-bot).
 
 What is told, each with its switch:
 
