@@ -63,7 +63,7 @@ Linux, Docker, NAS and Raspberry Pi.
 - [Compression](Compression): NSZ and XCZ, how files are checked, complete packs and splitting
 - [Cheats](Cheats): the cheats of your games for the version you have, ready for the SD card
 - [Users and security](Users-and-security): accounts, roles, the internet, Cloudflare and verifying downloads
-- [Times to beat and sagas](Times-to-beat-and-sagas)
+- [Times to beat, scores and sagas](Times-to-beat-and-sagas)
 - [App on your phone](App-on-your-phone)
 - [Save vault](Save-vault): your saves on the server with JKSV
 - [Notifications and API](Notifications-and-API)

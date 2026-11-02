@@ -1,8 +1,10 @@
 **Your library at a glance**
 - Scans your folders (NSP, NSZ, XCI, XCZ and split files) and rescans by itself when files change
 - Missing updates (for games and DLC), missing DLC and missing games, with filters and search
-- Library filters by status, genre, players, language, format, region, collection, games or demos, and games
-  without a cover; sort by size, date added or time to beat; a search that forgives typos
+- Library filters by status, genre, players, language, score, format, region, collection, games or demos, and games
+  without a cover; sort by size, date added, time to beat or score; a search that forgives typos
+- Folders kept out of the library by how their names start, end or what they contain, or by an empty `.slmignore`
+  file in them (see the [FAQ](FAQ#how-do-i-keep-a-folder-out-of-the-library))
 - Quick search from any page (<kbd>Ctrl</kbd>+<kbd>K</kbd>, <kbd>/</kbd> or the magnifier in the header): games,
   series, collections, pages and sections of Settings, chosen with the arrows and opened with Enter
 - Game pages with description, screenshots, DLC, downloads (a whole game as one ZIP) and the **version history**:
@@ -17,8 +19,9 @@
 - **Upcoming releases**: a calendar of the games coming out, with your wishlist and the sequels of your series first
 - **Series**: how many games of each series you have and which ones are missing
 - A wishlist of games you do not have yet, with a notification when they come out
-- **Times to beat** (optional, from [IGDB](https://www.igdb.com)): how long each game takes, quick, story and 100%,
-  and how many hours your library adds up to
+- **Times to beat and scores** (optional, from [IGDB](https://www.igdb.com)): how long each game takes, quick, story
+  and 100%, and how many hours your library adds up to; the scores of the critics and the players, to sort and filter
+  the library by
 
 **Save vault**
 - Keep the backups of your saves on your server: **JKSV** on the console uploads them over WebDAV, a ZIP per backup,

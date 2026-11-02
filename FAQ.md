@@ -40,6 +40,19 @@ version. The app keeps the old update that has cheats when the newer one has non
 It is a collection: one cartridge with several games, each with its update. Organize names it after all of them so it
 is not mistaken for the update of one game. See [Cartridges with several games](Organize-and-duplicates#cartridges-with-several-games).
 
+## How do I keep a folder out of the library?
+
+In two ways, which work together:
+
+- **By its name**, in **Settings › Library › Folders to skip** (also in the setup wizard): three lists, one text per
+  line, for the folders whose names **start with**, **end with** or **contain** it, in any case. For example `_` in
+  the first list skips `_Tests` and `_Pending`.
+- **By a file in it**, whatever its name: put an empty file named `.slmignore` in the folder. Delete the file to have
+  it read again.
+
+What is inside such a folder is not scanned, organized or deleted, and Organize never moves a game into it. The
+folders chosen in **Folders to scan** are always read.
+
 ## Does it work without internet?
 
 Yes, once the titles database is downloaded. Without internet there are no new updates, covers, cheats or times to

@@ -1,18 +1,29 @@
 ![The Series page](https://raw.githubusercontent.com/wiki/DeLFuS77/switch-library-manager-web/images/sagas.png)
 
-Optional: the game pages can show how long each game takes to beat (quick, story and 100%), the library can be
-sorted by it and Statistics adds up the hours of your games. The times come from [IGDB](https://www.igdb.com), free
-for non-commercial use, through your own Twitch application:
+Optional: the game pages can show how long each game takes to beat (quick, story and 100%) and its scores, the
+library can be sorted by them and Statistics adds up the hours of your games. The times and the scores come from
+[IGDB](https://www.igdb.com), free for non-commercial use, through your own Twitch application:
 
 1. Have a Twitch account with two-step verification enabled.
 2. In [dev.twitch.tv/console](https://dev.twitch.tv/console), **Register Your Application**: any name,
    OAuth Redirect URL `http://localhost`, category *Application Integration*, client type **Confidential**.
-3. Copy its **Client ID**, create a **Client Secret**, and paste both in **Settings > General > Times to beat**
-   (or set `SLM_IGDB_CLIENT_ID` and `SLM_IGDB_CLIENT_SECRET`).
+3. Copy its **Client ID**, create a **Client Secret**, and paste both in **Settings > General > Times to beat and
+   scores** (or set `SLM_IGDB_CLIENT_ID` and `SLM_IGDB_CLIENT_SECRET`).
 
-After the next scan, the games are looked up in the background, a few a second as IGDB asks, and the times are kept
-in `timetobeat.json` in the data folder, so each game is looked up once (again after some months). The secret stays
-on the server and is never shown again. Games that nobody reported on IGDB have no time.
+After the next scan, the games are looked up in the background, a few a second as IGDB asks, and the times and scores
+are kept in `timetobeat.json` in the data folder, so each game is looked up once (again after some months). The secret
+stays on the server and is never shown again. Games that nobody reported on IGDB have no time.
+
+## Scores
+
+With the same keys, each game page shows its scores on IGDB under the publisher: the one of the **critics** (the
+reviews of other sites) and the one of the **players** (the users of IGDB), each with how many reviews or votes it
+comes from. A score is green from 75, orange from 50 and grey below; from 90 it shines. Games without reviews or votes
+show none.
+
+The library can be sorted by **Score** and, in **Filters › Score**, show only the games of 70, 80 or 90 or more. Both
+use the score of the critics, or the one of the players when a game has no reviews. Games looked up before 1.70.0
+are looked up once more to get their scores.
 
 The same keys give the **Sagas** the series of your games from IGDB, its *collections*, kept in `igdbseries.json`.
 

@@ -32,8 +32,8 @@ The games in your folders, with their cover, status and DLC. The counters at the
 
 ![A game page](https://raw.githubusercontent.com/wiki/DeLFuS77/switch-library-manager-web/images/game.png)
 
-Everything about one game: its facts (title ID, release, region, genres, players, languages, installed and
-latest version, time to beat), the description and screenshots, the version history, its files with their size and
+Everything about one game: its scores from IGDB under the publisher, its facts (title ID, release, region, genres,
+players, languages, installed and latest version, time to beat), the description and screenshots, the version history, its files with their size and
 version, its DLC, its series, the backups of its saves and its cheats. **Download all** gives the game, its updates and
 DLC in one ZIP; **Complete pack** makes one NSP with all of them.
 
