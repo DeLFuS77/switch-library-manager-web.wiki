@@ -4,7 +4,7 @@ Most settings are in the web interface. `settings.json` in the data folder also 
 
 | Setting | Description |
 |---|---|
-| `port` | Port of the web interface, `3000` by default |
+| `port` | Port of the web interface, `3000` by default. With Docker it is simpler to change the published port (`-p 8080:3000`); if this one changes, the health check of the container follows it |
 | `debug` | Detailed log, useful when reporting a problem |
 | `scan_workers` | Files read at the same time when scanning. `0` (default) uses up to 4; more for fast network storage, `1` for one slow disk |
 | `titles_json_url` | Titles database. Default: the `data` release of this repository |

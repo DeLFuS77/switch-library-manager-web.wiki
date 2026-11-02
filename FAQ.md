@@ -53,7 +53,8 @@ that folder to the new place and point the new installation to it. Weekly backup
 
 ## Is it safe to open it to the internet?
 
-Create an administrator first: until one exists the app refuses everything from outside your network. It protects
+Create an administrator first: until one exists the app refuses everything from outside your network, and the first
+one can only be created with the one-time setup code of the log. It protects
 against brute force, bots and the usual web attacks, and supports HTTPS behind a reverse proxy or Cloudflare. A VPN
 is still the safest. See [Users and security](Users-and-security).
 

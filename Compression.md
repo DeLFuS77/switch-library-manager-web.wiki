@@ -48,6 +48,13 @@ game installs and plays like the original. Such an NCA is then checked by the ha
 its header, like hactool does: when every hash matches the file is fine (rewritten, not damaged), else it is damaged.
 The romfs of an update cannot be checked on its own (it patches the game), the rest of the update is.
 
+The check has three levels, chosen on the **Issues** page next to its buttons: **Signature** reads the header of every
+NCA and tells in seconds whether it has the signature of Nintendo; **Hash** reads every file whole, as above; **Both**
+does the two, the hashes even when the signature fails. A file whose data does not match its hashes is **Failed**, in
+red: it is damaged. A file with an NCA not signed by Nintendo and nothing damaged is **Modified**, in orange: a tool
+rewrote it, and it usually installs and plays, so it does not count as failed. The scheduled checks and the automations
+check both.
+
 Compression runs in the background as a task, can be cancelled and uses at most half of the processors. Update
 patches are compressed too. Like nsz, an XCZ keeps only the secure partition, the one installers use.
 

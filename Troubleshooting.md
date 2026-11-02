@@ -8,6 +8,11 @@ to ask for help: it holds no key and no password.
 open `http://<address of the server>:3000`. `docker logs switch-library-manager-web` shows why the app stopped, if it
 did.
 
+**The setup code is not accepted, or I cannot find it.** It is in the log, where it says `SETUP CODE` (see
+[Users and security](Users-and-security#the-setup-code-of-the-first-administrator)); it changes every time the app
+starts, so take the last one. After 10 wrong codes it is blocked for a while: wait, or start the app again for a new
+code. If the log cannot be read, set `SLM_AUTH_USERNAME` and `SLM_AUTH_PASSWORD` in the container instead.
+
 **"The data folder is not writable".** Set `PUID` and `PGID` to the owner of the folders on the host (on Unraid
 `99` and `100`).
 
@@ -24,9 +29,13 @@ placeholder is shown and the next scan tries again.
 for a newer firmware) and recognized it by its name. It works, but cannot be checked or compressed until the keys
 can read it.
 
-**A file is "damaged".** Its content does not match its content ID: the copy is broken. Get it again; until then the
-app never deletes the other copies of that title because of it. A file whose NCA header was rewritten by another
-tool is told apart and is not damaged.
+**A file is "damaged" (Failed).** Its content does not match its content ID: the copy is broken. Get it again; until
+then the app never deletes the other copies of that title because of it. A file whose NCA header was rewritten by
+another tool is told apart and is not damaged.
+
+**A file is "Modified".** An NCA of it has no signature of Nintendo, while nothing in it is damaged: a tool rewrote it,
+to take out its rights ID for example. It usually installs and plays; keep another copy if you want the dump as
+Nintendo made it.
 
 **A file was "cut short".** A copy or a download stopped halfway. Issues can delete these files once they have not
 changed for some minutes.

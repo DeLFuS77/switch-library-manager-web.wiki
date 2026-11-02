@@ -92,7 +92,9 @@ download as an image and share.
 Every file that could not be added to the library, damaged files, duplicates and old versions, grouped by kind, each
 with the reason in plain words and what to do. Files cut short (an interrupted copy or download) and damaged files can
 be deleted from here, all at once; each file that cannot be read, is damaged or cut short also has its own **Delete**
-button, after a confirmation; duplicates have **Keep this one**; unsupported file types can be ignored.
+button, after a confirmation; duplicates have **Keep this one**; unsupported file types can be ignored. At the top,
+**Check new files** and **Check everything again** check the files at the level chosen beside them (Signature, Hash or
+Both); each damaged file shows **Failed** and each file rewritten by a tool **Modified**.
 
 ## Space
 

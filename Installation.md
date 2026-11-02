@@ -21,9 +21,10 @@ Then open http://localhost:3000 (or the address of your server).
 
 | Setting | Meaning |
 |---|---|
-| `-p 3000:3000` | The port of the web interface |
+| `-p 3000:3000` | The port of the web interface. For another one, change the first number: `-p 8080:3000` |
 | `/usr/local/share/switch-library-manager-web` | Data folder: settings, caches, covers and **your keys** |
 | `/mnt/roms` | Your games; writable, to organize and compress files |
+| `/mnt/roms2` | Optional: games in a second folder, such as another disk (`-v /path/to/more/games:/mnt/roms2`). Add `/mnt/roms2` to **Folders to scan** in **Settings › Library** |
 | `PUID`, `PGID` | The user and group that own your games (`id` on the host). The app never runs as root |
 | `TZ` | Your time zone, for dates and scheduled synchronizations |
 
@@ -45,10 +46,15 @@ On every system you need:
 - **A folder for the app's data** (settings, caches, covers). Put **your own** `prod.keys` there, dumped from your
   console; no keys are included or downloaded.
 - **The folder of your games** (NSP, NSZ, XCI, XCZ), readable and writable so the app can organize and compress them.
+  Games in a second folder, such as another disk, can be mounted at `/mnt/roms2` (the compose files have the line ready)
+  and added to **Folders to scan** in **Settings › Library**.
 - **PUID and PGID**: the user and group that own your games folder. The app runs as that user, never as root.
 
 After the installation, open `http://<address of the NAS>:3000` and set your folders in **Settings**. Create an
-administrator in **Users** before the app can be reached from outside your network.
+administrator in **Users** before the app can be reached from outside your network. The first one needs the setup code
+that the app writes in the log of the container when it starts without users: look for `SETUP CODE` (Synology:
+Container Manager > Container > the app > Details > Log; Portainer: Containers > the app > Logs). It works once and
+changes every time the app starts.
 
 #### Synology
 
@@ -63,8 +69,9 @@ DSM 7.2 or newer, with **Container Manager** installed from the Package Center.
    - **Path**: `/volume1/docker/switch-library-manager-web`
    - **Source**: *Create docker-compose.yml*, and paste
      [templates/synology/docker-compose.yml](https://github.com/DeLFuS77/switch-library-manager-web/blob/master/templates/synology/docker-compose.yml).
-4. Change `/volume1/Switch` to the folder of your games, and `PUID`/`PGID` if yours are different. Click **Next** and
-   **Done**: the image is downloaded and the app starts.
+4. Change `/volume1/Switch` to the folder of your games, and `PUID`/`PGID` if yours are different. For games in a
+   second folder, remove the `#` of the `/mnt/roms2` line and set its folder. Click **Next** and **Done**: the image is
+   downloaded and the app starts.
 
 #### Portainer
 
@@ -90,7 +97,15 @@ The data folder keeps the settings, users and covers, so nothing is lost when th
 
 Search for **Switch Library Manager** in the **Apps** tab and install it. The port, folders and user (`99:100`) are
 filled in, and can be changed when installing or later with **Edit**. Set **Switch library** to the share with your
-games, for example `/mnt/user/switch`, and copy your keys to `/mnt/user/appdata/switch-library-manager-web/`.
+games, for example `/mnt/user/switch`, and copy your keys to `/mnt/user/appdata/switch-library-manager-web/`. Games in
+another share or disk go in **Second Switch library**, which can stay empty: then add `/mnt/roms2` to **Folders to scan**
+in **Settings › Library**.
+
+The setup code of the first administrator is in the log of the container: in the **Docker** tab, click the icon of the
+app and choose **Logs**. To sign in through Authelia, Authentik or Cloudflare Access, fill in **Sign-in portal header**
+(with **Trusted proxies**) or **Cloudflare Access team** and **Cloudflare Access AUD**; to sign in with OpenID Connect,
+**OpenID Connect issuer**, **OpenID Connect client ID** and **OpenID Connect client secret**. The rest is in
+**Settings › Sign-in portal**.
 
 The template can also be installed by hand: in a terminal on the server run
 

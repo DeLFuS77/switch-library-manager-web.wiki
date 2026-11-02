@@ -27,7 +27,7 @@ a **setup wizard**, one step at a time:
 | Your library | Hide demos, list updates for DLC, show cheats |
 | Background hours | When heavy work (thumbnails, file checks, compression) may run, for example at night |
 | Compression, automations, notifications | Everything can stay off for now |
-| Administrator | Create one now if the app can be reached from outside your home |
+| Administrator | Create one now if the app can be reached from outside your home, with the setup code of the log (see [Users and security](Users-and-security#the-setup-code-of-the-first-administrator)) |
 
 Every step can be skipped and the wizard can be opened again from **Settings** at any time.
 
