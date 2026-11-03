@@ -34,7 +34,8 @@
   downloaded once a day at most; it can be turned off in Settings. New cheats for your games can be notified
 
 **Statistics**
-- Charts of your library: space by content and format, genres, publishers, years, the largest games and its history
+- Charts of your library: space by content and format, genres, publishers, years, the largest games, its history and
+  the scores of its games, next to your own ratings
 - **Your year on Switch**: what came to your library in a year (games, updates, DLC, the busiest month, your
   favorite genre and more), ready to download as an image and share
 - Export as CSV, JSON or a web page to share

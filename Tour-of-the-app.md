@@ -76,7 +76,8 @@ The series of which you have a game, "4 of 6", with the games you are missing to
 ![The Statistics page](https://raw.githubusercontent.com/wiki/DeLFuS77/switch-library-manager-web/images/statistics.png)
 
 What you have, how much space it takes and what is missing: space by content and format, genres, publishers, years,
-the largest games, the history of your library and the hours to beat it.
+the largest games, the history of your library, the hours to beat it and the scores of your games
+next to your own ratings.
 
 ## Your year on Switch
 
