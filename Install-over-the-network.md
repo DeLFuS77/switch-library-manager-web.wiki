@@ -2,6 +2,9 @@ Install over the network serves the games of your library to your consoles, with
 off until you turn it on in **Settings › Install over the network**, it needs users with a password, and it answers
 only on the local network unless you tick **Answer also from outside the local network**.
 
+The list of files the consoles see is made after each scan and kept. In a big library on a NAS, the first time
+it can take a few minutes, as every NSZ and XCZ is opened once: meanwhile NXDock shows how far it is.
+
 ### NXDock (recommended)
 
 NXDock is the installer for the console of this project; it comes out soon. Open it on the console: it finds the app by itself and shows a code. The app
