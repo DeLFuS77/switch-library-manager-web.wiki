@@ -4,7 +4,7 @@ only on the local network unless you tick **Answer also from outside the local n
 
 ### NXDock (recommended)
 
-Open [NXDock](https://github.com/DeLFuS77/NXDock) on the console: it finds the app by itself and shows a code. The app
+NXDock is the installer for the console of this project; it comes out soon. Open it on the console: it finds the app by itself and shows a code. The app
 shows **A console wants to connect** with the same code: check that they match and press **Accept**. The console keeps
 its key (you see it in **My account**) and signs in by itself the next times. From there:
 
