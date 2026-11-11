@@ -25,7 +25,7 @@ between balanced and maximum is usually a few percent. A file
 compresses well when its game has much uncompressed data (videos, textures); games already compressed by their
 makers save little, and the page shows an estimate for each file from what your earlier compressions saved.
 
-**Which installers.** DBI and Tinfoil install NSZ and XCZ directly. For a tool that only takes NSP, decompress the NSZ
+**Which installers.** NXDock, DBI and Tinfoil install NSZ and XCZ directly. For a tool that only takes NSP, decompress the NSZ
 below on the same page.
 
 **Games without a ticket.** Some NSP have no ticket, and then their title key must be in `title.keys`. Without it the
