@@ -84,4 +84,12 @@ NSP would mean signing them again. Each part keeps the header of the original ca
 
 Both run as tasks that can be paused and resumed, also after a restart.
 
+### Optimize for install (experimental)
+
+In the **More** menu of a game with its update. The game and its update become one NSP that takes much less room once
+installed: one game of the version of the update, its data compressed with the LZ4 the system reads. It is written next
+to the game, and the game and its update are kept. Install it with NXDock or DBI, with sigpatches and firmware 12.0.0
+or newer. Do not install official updates over it: when a newer update comes, optimize the game again with it. DLC are
+left as they are. In the Library it shows as **Optimized**, with the version it holds.
+
 <sub>The screenshots show the [demo mode](Demo-mode): the games, publishers and covers are made up.</sub>

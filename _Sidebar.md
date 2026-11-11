@@ -12,6 +12,7 @@
 - [Compression](Compression)
 - [NSZ compatibility](NSZ-compatibility)
 - [Uploading games](Uploading-games)
+- [Install over the network](Install-over-the-network)
 - [Cheats](Cheats)
 - [Users and security](Users-and-security)
 - [Times to beat, scores and sagas](Times-to-beat-and-sagas)

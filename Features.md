@@ -23,6 +23,12 @@
   and 100%, and how many hours your library adds up to; the scores of the critics and the players, to sort and filter
   the library by
 
+**Install over the network**
+- Install the games of your library on your consoles without copying them to the SD card: [NXDock](https://github.com/DeLFuS77/NXDock),
+  DBI and the installers that read an index of Tinfoil (CyberFoil, Sphaira) see it over the network. Off until you turn it on
+- NXDock finds the app by itself and is paired with a code; send a game to a console from its page and follow its install
+  queue from the web. NXDock also keeps the saves of its games in the app and uploads the games the console dumps
+
 **Save vault**
 - Keep the backups of your saves on your server: **JKSV** on the console uploads them over WebDAV, a ZIP per backup,
   matched to the games of your library, with their history, downloads, a limit of backups per game and a message for
@@ -66,6 +72,7 @@
 - Complete packs: the game, its latest update and its DLC in one NSP (or NSZ) to install at once, without the
   delta fragments of the update, from a game page or for many games at once; checked before the separate files are
   deleted, only if you choose it
+- Optimize for install (experimental): a game and its update in one NSP that takes much less room once installed
 - Split multi-title files ("SuperNSP", packs made here or by other tools) back into one NSP or NSZ per game, update
   and DLC, in bulk, without decompressing or changing what they hold; a cartridge with several games into one XCI or XCZ per game
 - Space page: see how much old updates, duplicates and already compressed originals take, and free it safely
